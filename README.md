@@ -1,7 +1,7 @@
 # 안녕하세요, 유예린입니다. 👋
 
 로봇과 다양한 소프트웨어 시스템을 연결하는  
-**로봇 소프트웨어 / FMS / 시스템 통합 개발**에 관심이 있습니다.
+**로봇 소프트웨어와 FMS, 로봇 시스템 연동**에 관심이 있습니다.
 
 Python과 FastAPI를 기반으로 서버 개발을 시작해,
 ROS2 기반 프로젝트에서 로봇의 상태와 작업을 관리하고  
@@ -47,7 +47,7 @@ Vision, AI, 관제 시스템과 실제 로봇을 하나의 흐름으로 연결�
 > TurtleBot, Vision, Robot Cell, Unity를 하나의 생산 흐름으로 연결한 자동화 공장 시스템
 
 **Role**  
-Voice AI / FMS / Backend / Database / System Integration
+Voice AI / FMS / Backend / Database / Robot System Integration
 
 **Tech**  
 `Python` `FastAPI` `PostgreSQL` `Redis`  
